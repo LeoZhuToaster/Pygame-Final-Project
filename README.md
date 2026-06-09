@@ -54,6 +54,7 @@ Each folder contains animation frames for different enemy types:
 - `redbat` - red bat enemy animation - source: [https://www.newgrounds.com/art/view/urutaudevstudios/character-flying-animation-pixel-art]
 - `slime_ani` - slime animation - source: [https://rvros.itch.io/pixel-art-animated-slime]
 - `panda_walk` - player character animation - source: [https://www.youtube.com/watch?v=mnnLVZeKd2E]
+- `images` - random assortment of all images/assets used
 
 Animation frames - source: [https://claude.ai]
 Each folder contains all the animation frames for each different animation
