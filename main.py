@@ -36,8 +36,8 @@ class Enemy(pygame.sprite.Sprite):
         super().__init__()
         y_pos = FLOOR
         if type == "fly":
-            fly_1_image = pygame.image.load("images/fly1.png").convert_alpha()
-            fly_2_image = pygame.image.load("images/fly2.png").convert_alpha()
+            fly_1_image = pygame.image.load("assets/images/fly1.png").convert_alpha()
+            fly_2_image = pygame.image.load("assets/images/fly2.png").convert_alpha()
             fly_1 = pygame.transform.scale_by(fly_1_image, 0.25)
             fly_2 = pygame.transform.scale_by(fly_2_image, 0.25)
             self.frames = [fly_1, fly_2]
@@ -46,7 +46,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "rock":
             all_rocks = []
             for i in range(1, 7):
-                rock_load = pygame.image.load(f"images/rock{i}.png").convert_alpha()
+                rock_load = pygame.image.load(
+                    f"assets/images/rock{i}.png"
+                ).convert_alpha()
                 rock_scale = pygame.transform.scale_by(rock_load, 0.25)
                 # The append used here puts all the loaded images into the all_rocks list
                 all_rocks.append(rock_scale)
@@ -58,7 +60,7 @@ class Enemy(pygame.sprite.Sprite):
             all_golems = []
             for i in range(1, 11):
                 golem_load = pygame.image.load(
-                    f"golem_walk/golem{i}.png"
+                    f"assets/golem_walk/golem{i}.png"
                 ).convert_alpha()
                 golem_scale = pygame.transform.scale_by(golem_load, 0.4)
                 golem_flipped = pygame.transform.flip(golem_scale, True, False)
@@ -69,7 +71,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "wood":
             all_woods = []
             for i in range(1, 4):
-                wood_load = pygame.image.load(f"images/wood{i}.png").convert_alpha()
+                wood_load = pygame.image.load(
+                    f"assets/images/wood{i}.png"
+                ).convert_alpha()
                 wood_scale = pygame.transform.scale_by(wood_load, 0.25)
                 all_woods.append(wood_scale)
             wood_choice = random.choice(all_woods)
@@ -79,7 +83,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "bat":
             all_bats = []
             for i in range(1, 7):
-                bat_load = pygame.image.load(f"bat_fly/wing{i}.png").convert_alpha()
+                bat_load = pygame.image.load(
+                    f"assets/bat_fly/wing{i}.png"
+                ).convert_alpha()
                 bat_scale = pygame.transform.scale_by(bat_load, 0.3)
                 all_bats.append(bat_scale)
             self.frames = all_bats
@@ -89,7 +95,7 @@ class Enemy(pygame.sprite.Sprite):
             all_slimes = []
             for i in range(1, 5):
                 slime_load = pygame.image.load(
-                    f"slime_ani/slime{i}.png"
+                    f"assets/slime_ani/slime{i}.png"
                 ).convert_alpha()
                 slime_scale = pygame.transform.scale_by(slime_load, 0.3)
                 all_slimes.append(slime_scale)
@@ -99,7 +105,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "blob":
             all_blobs = []
             for i in range(1, 11):
-                blob_load = pygame.image.load(f"blob/blob{i}.png").convert_alpha()
+                blob_load = pygame.image.load(
+                    f"assets/blob/blob{i}.png"
+                ).convert_alpha()
                 blob_scale = pygame.transform.scale_by(blob_load, 0.8)
                 blob_flipped = pygame.transform.flip(blob_scale, True, False)
                 all_blobs.append(blob_flipped)
@@ -109,7 +117,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "dog":
             all_dogs = []
             for i in range(1, 9):
-                dog_load = pygame.image.load(f"dogwalk/dogwalk{i}.png").convert_alpha()
+                dog_load = pygame.image.load(
+                    f"assets/dogwalk/dogwalk{i}.png"
+                ).convert_alpha()
                 dog_scale = pygame.transform.scale_by(dog_load, 0.35)
                 dog_flipped = pygame.transform.flip(dog_scale, True, False)
                 all_dogs.append(dog_flipped)
@@ -119,7 +129,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "cat":
             all_cats = []
             for i in range(1, 9):
-                cat_load = pygame.image.load(f"catwalk/catwalk{i}.png").convert_alpha()
+                cat_load = pygame.image.load(
+                    f"assets/catwalk/catwalk{i}.png"
+                ).convert_alpha()
                 cat_scale = pygame.transform.scale_by(cat_load, 0.35)
                 cat_flipped = pygame.transform.flip(cat_scale, True, False)
                 all_cats.append(cat_flipped)
@@ -130,7 +142,7 @@ class Enemy(pygame.sprite.Sprite):
             all_birds = []
             for i in range(1, 8):
                 bird_load = pygame.image.load(
-                    f"birdwalk/birdwalk{i}.png"
+                    f"assets/birdwalk/birdwalk{i}.png"
                 ).convert_alpha()
                 bird_scale = pygame.transform.scale_by(bird_load, 0.7)
                 all_birds.append(bird_scale)
@@ -141,7 +153,7 @@ class Enemy(pygame.sprite.Sprite):
             all_monsters = []
             for i in range(1, 13):
                 monster_load = pygame.image.load(
-                    f"monster/monster{i}.png"
+                    f"assets/monster/monster{i}.png"
                 ).convert_alpha()
                 monster_scale = pygame.transform.scale_by(monster_load, 0.5)
                 all_monsters.append(monster_scale)
@@ -151,7 +163,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "redbat":
             all_rbats = []
             for i in range(1, 5):
-                rbat_load = pygame.image.load(f"redbat/rbat{i}.png").convert_alpha()
+                rbat_load = pygame.image.load(
+                    f"assets/redbat/rbat{i}.png"
+                ).convert_alpha()
                 rbat_scale = pygame.transform.scale_by(rbat_load, 0.3)
                 rbat_flipped = pygame.transform.flip(rbat_scale, True, False)
                 all_rbats.append(rbat_flipped)
@@ -161,7 +175,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "mage":
             all_mages = []
             for i in range(1, 8):
-                mage_load = pygame.image.load(f"magefloat/idle{i}.png").convert_alpha()
+                mage_load = pygame.image.load(
+                    f"assets/magefloat/idle{i}.png"
+                ).convert_alpha()
                 mage_scale = pygame.transform.scale_by(mage_load, 0.4)
                 mage_flipped = pygame.transform.flip(mage_scale, True, False)
                 all_mages.append(mage_flipped)
@@ -171,7 +187,9 @@ class Enemy(pygame.sprite.Sprite):
         elif type == "dwarf":
             all_dwarfs = []
             for i in range(1, 9):
-                dwarf_load = pygame.image.load(f"dwarf/dwarf{i}.png").convert_alpha()
+                dwarf_load = pygame.image.load(
+                    f"assets/dwarf/dwarf{i}.png"
+                ).convert_alpha()
                 dwarf_scale = pygame.transform.scale_by(dwarf_load, 0.4)
                 dwarf_flipped = pygame.transform.flip(dwarf_scale, True, False)
                 all_dwarfs.append(dwarf_flipped)
@@ -182,7 +200,7 @@ class Enemy(pygame.sprite.Sprite):
             all_fireflies = []
             for i in range(1, 3):
                 firefly_load = pygame.image.load(
-                    f"firefly/firefly{i}.png"
+                    f"assets/firefly/firefly{i}.png"
                 ).convert_alpha()
                 firefly_scale = pygame.transform.scale_by(firefly_load, 0.2)
                 firefly_flipped = pygame.transform.flip(firefly_scale, True, False)
@@ -224,15 +242,16 @@ class Panda(pygame.sprite.Sprite):
         self.panda_walk = []
         for i in range(1, 7):
             pandas = pygame.transform.scale(
-                pygame.image.load(f"panda_walk/walk{i}.png").convert_alpha(), (70, 98)
+                pygame.image.load(f"assets/panda_walk/walk{i}.png").convert_alpha(),
+                (70, 98),
             )
             self.panda_walk.append(pandas)
         self.panda_jump = pygame.transform.scale(
-            pygame.image.load("panda_walk/walk4.png").convert_alpha(), (70, 98)
+            pygame.image.load("assets/panda_walk/walk4.png").convert_alpha(), (70, 98)
         )
 
         self.panda_jump = pygame.transform.scale(
-            pygame.image.load("panda_walk/walk4.png").convert_alpha(), (70, 98)
+            pygame.image.load("assets/panda_walk/walk4.png").convert_alpha(), (70, 98)
         )
         # choosing different walk animations
         self.panda_index = 0
@@ -240,7 +259,7 @@ class Panda(pygame.sprite.Sprite):
         self.rect = self.image.get_rect(midbottom=(200, FLOOR))
         self.gravity = 0
         self.x_vel = 0
-        self.jump_sound = pygame.mixer.Sound("audio/jump.mp3")
+        self.jump_sound = pygame.mixer.Sound("assets/audio/jump.mp3")
         self.jump_sound.set_volume(0.4)
 
     def player_input(self):
@@ -360,7 +379,7 @@ class Death_animation(pygame.sprite.Sprite):
         # I used this loop so there isnt 120 lines of code to load the animation
         for i in range(1, 241):
             # I used Claude Sonnet 4.6 to generate these frames
-            frames = pygame.image.load(f"death_ani/death{i}.png").convert_alpha()
+            frames = pygame.image.load(f"assets/death_ani/death{i}.png").convert_alpha()
             self.animations.append(frames)
         # This add a index tracker and set the image on screen to the first animation frame
         self.current_animation = 0
@@ -398,7 +417,7 @@ class Midgame_animation(pygame.sprite.Sprite):
         self.is_animating = False
         for i in range(1, 241):
             # I used Claude Sonnet 4.6 to generate these frames
-            frames = pygame.image.load(f"midgame_ani/win{i}.png").convert_alpha()
+            frames = pygame.image.load(f"assets/midgame_ani/win{i}.png").convert_alpha()
             self.animations.append(frames)
         self.current_animation = 0
         self.image = self.animations[self.current_animation]
@@ -427,7 +446,9 @@ class Middeath_animation(pygame.sprite.Sprite):
         self.is_animating = False
         for i in range(1, 241):
             # I used Claude Sonnet 4.6 to generate these frames
-            frames = pygame.image.load(f"middeath_ani/windeath{i}.png").convert_alpha()
+            frames = pygame.image.load(
+                f"assets/middeath_ani/windeath{i}.png"
+            ).convert_alpha()
             self.animations.append(frames)
 
         self.current_animation = 0
@@ -460,7 +481,7 @@ class Endgame_animation(pygame.sprite.Sprite):
         for i in range(1, 481):
             # I used Claude Sonnet 4.6 to generate these frames
             frames = pygame.image.load(
-                f"endgame_ani/endgametrans{i}.png"
+                f"assets/endgame_ani/endgametrans{i}.png"
             ).convert_alpha()
             self.animations.append(frames)
         self.current_animation = 0
@@ -493,7 +514,7 @@ class Enddeath_animation(pygame.sprite.Sprite):
         for i in range(1, 241):
             # I used Claude Sonnet 4.6 to generate these frames
             frames = pygame.image.load(
-                f"endgame_death/deathtrans{i}.png"
+                f"assets/endgame_death/deathtrans{i}.png"
             ).convert_alpha()
             self.animations.append(frames)
         self.current_animation = 0
@@ -525,7 +546,7 @@ class Victorygame_animation(pygame.sprite.Sprite):
         for i in range(1, 241):
             # I used Claude Sonnet 4.6 to generate these frames
             frames = pygame.image.load(
-                f"victory_ani/victorytrans{i}.png"
+                f"assets/victory_ani/victorytrans{i}.png"
             ).convert_alpha()
             self.animations.append(frames)
         self.current_animation = 0
@@ -557,7 +578,7 @@ class Victorydeath_animation(pygame.sprite.Sprite):
         for i in range(1, 181):
             # I used Claude Sonnet 4.6 to generate these frames
             frames = pygame.image.load(
-                f"victorydeath_ani/greendeath{i}.png"
+                f"assets/victorydeath_ani/greendeath{i}.png"
             ).convert_alpha()
             self.animations.append(frames)
         self.current_animation = 0
@@ -623,36 +644,36 @@ score = 0
 game_state = "menu"
 # ----------------------Fonts----------------------
 # MAIN TITLE
-title_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 150)
+title_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 150)
 title_font.set_bold(True)
-subtitle_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 25)
+subtitle_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 25)
 # Menu items
-menu_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 35)
+menu_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 35)
 # Control items
-control_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 20)
+control_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 20)
 # DEATH
-death_font = pygame.font.Font("font/Metamorphous-Regular.ttf", 135)
+death_font = pygame.font.Font("assets/font/Metamorphous-Regular.ttf", 135)
 # Final score
-death1_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 22)
+death1_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 22)
 # Final score display
-score_display_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 42)
+score_display_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 42)
 # Retry and back to menu font
-retry_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 32)
+retry_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 32)
 # death screen instructions
-instruction_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 18)
+instruction_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 18)
 # mid game text
-midgame_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 70)
+midgame_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 70)
 midgame_font.set_bold(True)
 # end game text
-endgame_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 70)
+endgame_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 70)
 endgame_font.set_bold(True)
 # victory game text
-victorygame_font = pygame.font.Font("font/Cinzel-VariableFont_wght.ttf", 70)
+victorygame_font = pygame.font.Font("assets/font/Cinzel-VariableFont_wght.ttf", 70)
 victorygame_font.set_bold(True)
 
 # ----------------------Menu screen----------------------
 # Menu background
-menu_background_image = pygame.image.load("images/menu.png").convert()
+menu_background_image = pygame.image.load("assets/images/menu.png").convert()
 menu_bg_rect = menu_background_image.get_rect(topleft=(0, 0))
 # Title text
 title_surf = title_font.render("BAMBOO RUNNERS", False, GLOW_PURPLE)
@@ -669,7 +690,7 @@ subtitle2_surf = subtitle_font.render(
 )
 subtitle2_surf_rect = subtitle2_surf.get_rect(center=(WIDTH // 2, 240))
 # Panda mascot of game
-homepanda_surf = pygame.image.load("images/homepanda.png").convert_alpha()
+homepanda_surf = pygame.image.load("assets/images/homepanda.png").convert_alpha()
 homepanda_surf = pygame.transform.scale_by(homepanda_surf, 0.5)
 homepanda_rect = homepanda_surf.get_rect(center=(WIDTH // 2, 450))
 # Click to begin text
@@ -732,7 +753,7 @@ control5_hover = subtitle_font.render(
 )
 control5_hover_rect = control5_hover.get_rect(center=(WIDTH // 2, 665))
 # ----------------------Death screen----------------------
-death_screen = pygame.image.load("death_ani/death240.png")
+death_screen = pygame.image.load("assets/death_ani/death240.png")
 death_screen_rect = death_screen.get_rect(center=(WIDTH // 2, HEIGHT // 2))
 # text you died
 dead_surf = death_font.render("Y O U  D I E D", False, ROSE)
@@ -799,24 +820,24 @@ for _ in range(500):
     particle_group.add(Particle())
 
 # Music
-menu_music = pygame.mixer.Sound("audio/menu.mp3")
+menu_music = pygame.mixer.Sound("assets/audio/menu.mp3")
 menu_music.set_volume(0.4)
-midgame_music = pygame.mixer.Sound("audio/midgame.mp3")
+midgame_music = pygame.mixer.Sound("assets/audio/midgame.mp3")
 midgame_music.set_volume(0.6)
-endgame_music = pygame.mixer.Sound("audio/endgame.mp3")
+endgame_music = pygame.mixer.Sound("assets/audio/endgame.mp3")
 endgame_music.set_volume(0.8)
-death_music = pygame.mixer.Sound("audio/death.mp3")
+death_music = pygame.mixer.Sound("assets/audio/death.mp3")
 death_music.set_volume(0.6)
-victory_music = pygame.mixer.Sound("audio/victory.mp3")
+victory_music = pygame.mixer.Sound("assets/audio/victory.mp3")
 victory_music.set_volume(0.6)
 
 # ----------------------Earlygame screen----------------------
-background_surf = pygame.image.load("images/background.png").convert()
-floor_surf = pygame.image.load("images/floor.png").convert()
+background_surf = pygame.image.load("assets/images/background.png").convert()
+floor_surf = pygame.image.load("assets/images/floor.png").convert()
 floor_surf = pygame.transform.scale(floor_surf, (WIDTH, 268.5))
 
 # ----------------------Midgame screen----------------------
-midbackground_surf = pygame.image.load("midgame_ani/win240.png").convert()
+midbackground_surf = pygame.image.load("assets/midgame_ani/win240.png").convert()
 midgame_text_surf = midgame_font.render(
     "T H E   S C R E A M S   G R O W", False, PURPLE
 )
@@ -825,12 +846,16 @@ midgame_text_surf1 = midgame_font.render(
     "T H E   S C R E A M S   G R O W", False, GLOW_PURPLE
 )
 midgame_text_rect2 = midgame_text_surf.get_rect(center=(WIDTH // 2, HEIGHT // 2))
-middeath_background_surf = pygame.image.load("middeath_ani/windeath240.png").convert()
+middeath_background_surf = pygame.image.load(
+    "assets/middeath_ani/windeath240.png"
+).convert()
 
 # ----------------------Endgame screen----------------------
-endgamedeath_surf = pygame.image.load("endgame_death/deathtrans240.png").convert()
+endgamedeath_surf = pygame.image.load(
+    "assets/endgame_death/deathtrans240.png"
+).convert()
 endgamedeath_surf = pygame.transform.scale(endgamedeath_surf, (WIDTH, HEIGHT))
-endgame_surf = pygame.image.load("endgame_ani/endgametrans480.png").convert()
+endgame_surf = pygame.image.load("assets/endgame_ani/endgametrans480.png").convert()
 endgame_surf = pygame.transform.scale(endgame_surf, (WIDTH, HEIGHT))
 endgame_text_surf = endgame_font.render(
     "T H E   B L O O D   M O O N   R I S E S ", False, DARK_RED
@@ -842,10 +867,10 @@ endgame_text_surf1 = endgame_font.render(
 endgame_text_rect2 = endgame_text_surf.get_rect(center=(WIDTH // 2, HEIGHT // 2))
 
 # ----------------------Victorygame screen----------------------
-victorygame_surf = pygame.image.load("victory_ani/victorytrans240.png").convert()
+victorygame_surf = pygame.image.load("assets/victory_ani/victorytrans240.png").convert()
 victorygame_surf = pygame.transform.scale(victorygame_surf, (WIDTH, HEIGHT))
 victorygamedeath_surf = pygame.image.load(
-    "victorydeath_ani/greendeath180.png"
+    "assets/victorydeath_ani/greendeath180.png"
 ).convert()
 victorygamedeath_surf = pygame.transform.scale(victorygamedeath_surf, (WIDTH, HEIGHT))
 victorygame_text_surf = victorygame_font.render(
